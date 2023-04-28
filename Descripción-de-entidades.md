@@ -9,11 +9,12 @@ Este diseño de la plataforma de música proporciona una estructura para almacen
 
 ## Descripción de las entidades principales:
 
-“Usuarios” tiene atributos como ID de usuario, nombre de usuario, contraseña, correo electrónico, fecha de registro, suscripción activa (Sí/No), tipo de suscripción (Gratuita, Premium) y fecha de caducidad de la suscripción. Esta entidad almacena información sobre los usuarios registrados en la plataforma.
-
-“Álbumes” tiene atributos como ID del álbum, título del álbum, artista, género, fecha de lanzamiento, popularidad, número de canciones y duración total del álbum. Esta entidad almacena información sobre los álbumes disponibles en la plataforma.
-
-“Artistas” tiene atributos como ID del artista, nombre del artista, género, fecha de nacimiento, lugar de nacimiento y popularidad. Esta entidad almacena información sobre los artistas cuyas canciones están disponibles en la plataforma.
+| Entidad | Atributos |
+| --- | --- |
+| Usuarios | ID de usuario, nombre de usuario, contraseña, correo electrónico, fecha de registro, suscripción activa (Sí/No), tipo de suscripción (Gratuita, Premium), fecha de caducidad de la suscripción |
+| Canciones | ID de canción, título de la canción, artista, género, fecha de lanzamiento, duración, popularidad, ID del álbum, ID del artista |
+| Álbumes | ID del álbum, título del álbum, artista, género, fecha de lanzamiento, popularidad, número de canciones, duración total del álbum |
+| Artistas | ID del artista, nombre del artista, género, fecha de nacimiento, lugar de nacimiento, popularidad |
 
 ## Descripción secundarias:
 
