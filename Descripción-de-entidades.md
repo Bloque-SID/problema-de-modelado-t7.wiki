@@ -30,4 +30,15 @@ Este diseño de la plataforma de música proporciona una estructura para almacen
 | --- | --- |
 | Comentarios | ID del comentario, ID de usuario, ID de canción, texto del comentario, fecha de publicación |
 
+## Descripción
+
+| Entidad | Relaciones |
+| --- | --- |
+| Usuarios | Posee (Listas de reproducción) |
+| Canciones | Pertenece a (Álbumes), Incluye (Listas de reproducción, Usuarios) |
+| Álbumes |  |
+| Artistas |  |
+| Listas de reproducción | Posee (Usuarios), Incluye (Canciones, Usuarios) |
+| Seguimiento de reproducciones |  |
+| Comentarios |  |
 
