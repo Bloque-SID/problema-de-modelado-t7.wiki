@@ -18,12 +18,16 @@ Este diseño de la plataforma de música proporciona una estructura para almacen
 
 ## Descripción secundarias:
 
-“Listas de reproducción” tiene atributos como ID de la lista de reproducción, nombre de la lista de reproducción, descripción, fecha de creación y popularidad. Esta entidad almacena información sobre las listas de reproducción creadas por los usuarios en la plataforma.
+| Entidad | Atributos |
+| --- | --- |
+| Listas de reproducción | ID de la lista de reproducción, nombre de la lista de reproducción, descripción, fecha de creación, popularidad |
+| Seguimiento de reproducciones | ID del seguimiento, ID de usuario, ID de canción, fecha de reproducción |
 
-“Seguimiento de reproducciones” tiene atributos como ID del seguimiento, ID de usuario, ID de canción y fecha de reproducción. Esta entidad almacena información sobre las reproducciones de canciones por parte de los usuarios en la plataforma.
 
 ## Descripción débil: 
 
-"Comentarios” tiene atributos como ID del comentario, ID de usuario, ID de canción, texto del comentario y fecha de publicación. Esta entidad almacena información sobre los comentarios dejados por los usuarios en las canciones en la plataforma.
+| Entidad | Atributos |
+| --- | --- |
+| Comentarios | ID del comentario, ID de usuario, ID de canción, texto del comentario, fecha de publicación |
 
 
