@@ -30,15 +30,15 @@ Este diseño de la plataforma de música proporciona una estructura para almacen
 | --- | --- |
 | Comentarios | ID del comentario, ID de usuario, ID de canción, texto del comentario, fecha de publicación |
 
-## Descripción
+## Resumen de relaciones
 
-| Entidad | Relaciones |
-| --- | --- |
-| Usuarios | Posee (Listas de reproducción) |
-| Canciones | Pertenece a (Álbumes), Incluye (Listas de reproducción, Usuarios) |
-| Álbumes |  |
-| Artistas |  |
-| Listas de reproducción | Posee (Usuarios), Incluye (Canciones, Usuarios) |
-| Seguimiento de reproducciones |  |
-| Comentarios |  |
+| Entidad 1 | Entidad 2 | Relación | Entidad Intermedia |
+| --- | --- | --- | --- |
+| Usuario | Lista de Reproducción | 1:N | - |
+| Artista | Álbum | 1:N | - |
+| Álbum | Canción | 1:N | - |
+| Lista de Reproducción | Canción | N:M | Canciones en Lista de Reproducción |
+| Usuario | Canción | N:M | Comentarios |
+| Canción | Álbum y Sencillo | Grado tres | Canciones en Álbum y Canciones en Sencillo |
+| Canción | Artista | N:M | Interpretaciones |
 
