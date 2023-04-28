@@ -42,3 +42,35 @@ Este diseño de la plataforma de música proporciona una estructura para almacen
 | Canción | Álbum y Sencillo | Grado tres | Canciones en Álbum y Canciones en Sencillo |
 | Canción | Artista | N:M | Interpretaciones |
 
+
+## Resumen de atributos:
+
+| Atributo | Entidad | Tipo de dato |
+| --- | --- | --- |
+| id | Usuario | Entero |
+| nombre | Usuario | Texto |
+| correo electrónico | Usuario | Texto |
+| id | Lista de Reproducción | Entero |
+| nombre | Lista de Reproducción | Texto |
+| id_usuario | Lista de Reproducción | Entero |
+| id | Artista | Entero |
+| nombre | Artista | Texto |
+| id | Álbum | Entero |
+| título | Álbum | Texto |
+| fecha de lanzamiento | Álbum | Fecha |
+| id_artista | Álbum | Entero |
+| id | Canción | Entero |
+| título | Canción | Texto |
+| duración | Canción | Tiempo |
+| id_álbum | Canción | Entero |
+| id_sencillo | Canción | Entero |
+| id_lista_de_reproducción | Canciones en Lista de Reproducción | Entero |
+| id_canción | Canciones en Lista de Reproducción | Entero |
+| veces_agregada_a_lista_de_reproducción  | Canciones en Lista de Reproducción  | Entero  |
+| id_usuario  | Comentarios  | Entero  |
+| id_canción  | Comentarios  | Entero  |
+| contenido_del_comentario  | Comentarios  | Texto  |
+| fecha_de_creación_del_comentario  | Comentarios  | Fecha  |
+| posición_en_el_álbum  | Canciones en Álbum  | Entero  |
+| fecha_de_lanzamiento_del_sencillo  | Canciones en Sencillo  |--------------------------------------------------------------------------
+
