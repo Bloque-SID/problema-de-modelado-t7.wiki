@@ -1,4 +1,5 @@
 Modelo conceptual en diagrams.net:
+<img width="1238" alt="image" src="https://user-images.githubusercontent.com/84475698/235266508-f566870a-37c1-446c-bac6-82720b5bf7fa.png">
 
 [Modelado conceptual](https://app.diagrams.net/?src=about#G1D53n4v2K-k902r6Dg45zumN3NYht3YJM)
 
