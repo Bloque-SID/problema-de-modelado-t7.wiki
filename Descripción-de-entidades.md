@@ -72,5 +72,5 @@ Este diseño de la plataforma de música proporciona una estructura para almacen
 | contenido_del_comentario  | Comentarios  | Texto  |
 | fecha_de_creación_del_comentario  | Comentarios  | Fecha  |
 | posición_en_el_álbum  | Canciones en Álbum  | Entero  |
-| fecha_de_lanzamiento_del_sencillo  | Canciones en Sencillo  |--------------------------------------------------------------------------
+| fecha_de_lanzamiento_del_sencillo  | Canciones en Sencillo  |-----------------------------|
 
